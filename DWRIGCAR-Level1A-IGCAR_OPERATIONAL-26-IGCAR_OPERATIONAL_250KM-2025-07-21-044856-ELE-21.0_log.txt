@@ -1,0 +1,503 @@
+=== FILE INFO ===
+<class 'netCDF4.Dataset'>
+root group (NETCDF3_CLASSIC data model, file format NETCDF3):
+    Title: Data from SSPA based Doppler Weather Radar at C-Band
+    Institution: Jointly owned by IGCAR and Indian Space Research Organization
+    Comment: Data in this file has been/not been calibrated, corrected, or had any quality control performed, use with caution.
+    Instrument_name: CDWRIGCAR
+    platform_is_mobile: FALSE
+    location_description: CDWRIGCAR is located at IGCAR, Kalpakkam, chennai, India
+    Data_level_info: L1A
+    TaskName: IGCAR_OPERATIONAL_250KM
+    SchName: IGCAR_OPERATIONAL
+    SchCnt: 26
+    StationID: 128
+    StationName: DWRIGCAR
+    StationLatitude: 12.5788
+    StationLongitude: 80.1832
+    StationAltitude: 21.0000
+    RadarOperatingmode: RealTime
+    RadarCalibrationMode: -
+    ModeofOperation: STAR-Dual
+    Transmission: On
+    CoverageRange: 250
+    PRF-1: 551
+    PRF-2: 459
+    Coded_Uncoded: Coded
+    Decimation_Rate: 2.00
+    base_date: 21
+    time_coverage_start: 2025-07-21_04:48:26_UTC
+    time_coverage_end: 2025-07-21_04:48:56_UTC
+    Pulse1_selection: On
+    Pulse2_selection: On
+    Pulse3_selection: On
+    IF1_WaveFormType: Coded-NLFM
+    IF2_WaveFormType: Coded-NLFM
+    IF3_WaveFormType: UnCoded-CW
+    RF1_frequency: 5.600000
+    RF2_frequency: 5.612500
+    RF3_frequency: 5.623250
+    Long_Pulse_Width: 125.00
+    Mid_Pulse_Width: 16.00
+    Short_Pulse_Width: 1.00
+    Delay_Bw_Guard_RF1: 0.40
+    Delay_Bw_RF1_RF2: 1.00
+    Delay_Bw_RF2_RF3: 1.00
+    Delay_Bw_RF3_Guard: 1.80
+    VolumeCoveragePatternName: 1 elevation, 1 scan
+    VolumeCoveragePattern: Hemispheric Pattern
+    HorizontalBeamWidthInDegrees: 1
+    H_RF1_Transmitter_Path_Loss: 0.00
+    H_RF2_Transmitter_Path_Loss: -1.17
+    H_RF3_Transmitter_Path_Loss: -1.15
+    V_RF1_Transmitter_Path_Loss: -1.30
+    V_RF2_Transmitter_Path_Loss: -1.31
+    V_RF3_Transmitter_Path_Loss: -1.28
+    H_RF1_Transmitter_Path_Phase: -38.67
+    H_RF2_Transmitter_Path_Phase: 94.64
+    H_RF3_Transmitter_Path_Phase: -99.88
+    V_RF1_Transmitter_Path_Phase: 3.03
+    V_RF2_Transmitter_Path_Phase: 129.51
+    V_RF3_Transmitter_Path_Phase: -71.49
+    H_RF1_Radome_Loss: -0.20
+    H_RF2_Radome_Loss: -0.20
+    H_RF3_Radome_Loss: -0.20
+    V_RF1_Radome_Loss: -0.20
+    V_RF2_Radome_Loss: -0.20
+    V_RF3_Radome_Loss: -0.20
+    H_Tx_Monitoring_path_loss: -0.20
+    V_Tx_Monitoring_path_loss: -0.20
+    H_RF1_Antenna_Gain: 44.40
+    H_RF2_Antenna_Gain: 44.40
+    H_RF3_Antenna_Gain: 44.40
+    V_RF1_Antenna_Gain: 44.10
+    V_RF2_Antenna_Gain: 44.10
+    V_RF3_Antenna_Gain: 44.10
+    H_RF1_BeamWidth: 1.00
+    H_RF2_BeamWidth: 1.00
+    H_RF3_BeamWidth: 1.00
+    V_RF1_BeamWidth: 1.00
+    V_RF2_BeamWidth: 1.00
+    V_RF3_BeamWidth: 1.00
+    Antenna_SLL_H: 30.23
+    Antenna_SLL_V: 30.99
+    Crosspollevel_H: 35.67
+    Crosspollevel_V: 35.97
+    Pulse_compression_SLL_for_Low_and_High_pulsewidths: 35.00
+    Pulse_compression_Gain_for_Low_and_High_pulse_widths: 0.50
+    Solar_Flux_Density: 114.86
+    Scan_Mode: VolumeScan
+    Azimuth_RPM: 2.000000
+    Elevation_RPM: -
+    Scan_Count: 10
+    Azimuth_Start_Angle: 326.66
+    Azimuth_Stop_Angle: 325.68
+    Elevation_Start_Angle: 0.20
+    Elevation_Stop_Angle: 21.00
+    Azimuth_Encoder_Bias: 1.20
+    Elevation_Encoder_Bias: 1.00
+    RFBlankingSel: Off
+    RFBlank_Count: 0
+    HW_Prelimit_UP: 92.500000
+    HW_Prelimit_DN: -2.500000
+    HW_Finallimit_UP: 93.500000
+    HW_Finallimit_DN: -3.500000
+    Ray_missing: -
+    H-RF1_receiver_Path_Loss: 0.00
+    H-RF2_receiver_Path_Loss: 0.00
+    H-RF3_receiver_Path_Loss: 0.00
+    V-RF1_receiver_Path_Loss: 0.00
+    V-RF2_receiver_Path_Loss: 0.00
+    V-RF3_receiver_Path_Loss: 0.00
+    H-RF1_receiver_Path_Phase: 74.62
+    H-RF2_receiver_Path_Phase: -179.28
+    H-RF3_receiver_Path_Phase: -37.15
+    V-RF1_receiver_Path_Phase: -39.46
+    V-RF2_receiver_Path_Phase: 46.02
+    V-RF3_receiver_Path_Phase: 70.19
+    H-RF1_Noise_figure: 0.00
+    H-RF2_Noise_figure: 0.00
+    H-RF3_Noise_figure: 0.00
+    V-RF1_Noise_figure: 0.00
+    V-RF2_Noise_figure: 0.00
+    V-RF3_Noise_figure: 0.00
+    Noise_OnOff_Selection: Off
+    EffectiveNoise: 30.00
+    Horizontal_FrontEnd_Calibration_Attuenation_Range1: 0.00
+    Horizontal_FrontEnd_Calibration_Attuenation_Range2: 146.40
+    Horizontal_FrontEnd_Calibration_Attuenation_Range3: 146.50
+    Vertical_FrontEnd_Calibration_Attuenation_Range1: 0.00
+    Vertical_FrontEnd_Calibration_Attuenation_Range2: 146.40
+    Vertical_FrontEnd_Calibration_Attuenation_Range3: 146.50
+    Horizontal_FrontEnd_Calibration_Attuenation1_Value1: 30.00
+    Horizontal_FrontEnd_Calibration_Attuenation1_Value2: 30.00
+    Horizontal_FrontEnd_Calibration_Attuenation1_Value3: 3.00
+    Horizontal_FrontEnd_Calibration_Attuenation1_Value4: 3.00
+    Vertical_FrontEnd_Calibration_Attuenation1_Value1: 30.00
+    Vertical_FrontEnd_Calibration_Attuenation1_Value2: 30.00
+    Vertical_FrontEnd_Calibration_Attuenation1_Value3: 3.00
+    Vertical_FrontEnd_Calibration_Attuenation1_Value4: 3.00
+    Horizontal_FrontEnd_Calibration_Attuenation2_Value: 9.50
+    Vertical_FrontEnd_Calibration_Attuenation2_Value: 9.50
+    RF1_ADC_Switching_threshold_HH: -44.00
+    RF2_ADC_Switching_threshold_HH: -44.00
+    RF3_ADC_Switching_threshold_HH: -44.00
+    RF1_ADC_Switching_threshold_HL: -44.50
+    RF2_ADC_Switching_threshold_HL: -44.50
+    RF3_ADC_Switching_threshold_HL: -44.50
+    RF1_ADC_Switching_threshold_VH: -44.00
+    RF2_ADC_Switching_threshold_VH: -44.00
+    RF3_ADC_Switching_threshold_VH: -44.00
+    RF1_ADC_Switching_threshold_VL: -44.50
+    RF2_ADC_Switching_threshold_VL: -44.50
+    RF3_ADC_Switching_threshold_VL: -44.50
+    RF1_H_HighGain: 0
+    RF2_H_HighGain: 0
+    RF3_H_HighGain: 0
+    RF1_V_HighGain: 0
+    RF2_V_HighGain: 0
+    RF3_V_HighGain: 0
+    RF1_H_LowGain: 0
+    RF2_H_LowGain: 0
+    RF3_H_LowGain: 0
+    RF1_V_LowGain: 0
+    RF2_V_LowGain: 0
+    RF3_V_LowGain: 0
+    RF1_H_HighPhase: 0
+    RF2_H_HighPhase: 0
+    RF3_H_HighPhase: 0
+    RF1_V_HighPhase: 0
+    RF2_V_HighPhase: 0
+    RF3_V_HighPhase: 0
+    RF1_H_LowPhase: 0
+    RF2_H_LowPhase: 0
+    RF3_H_LowPhase: 0
+    RF1_V_LowPhase: 0
+    RF2_V_LowPhase: 0
+    RF3_V_LowPhase: 0
+    Radar_measured_sky_noise: 0.50
+    Radar_measured_cold_noise: 0.50
+    Radar_measured_hot_noise: 0.50
+    Receiver_Bandwidth-MHz: 1.40
+    AtmosphericLoss: 0.00
+    ProcessingTechnique: Time-Domain Pulse-Pair
+    DTP_1: 17
+    DTP_2: 20
+    Clutter_Filter: IIR_HP (1.77 m/s)
+    Filter_Order: 3
+    Filter_NotchWidth: 8
+    Filter_Attenuation: 50 dB
+    PulseWidth: 146.20
+    ElevationAngle: 21.0
+    Range_Bin_Resolution: 150.000000
+    IF3_Num_Range_Bins: 56
+    IF2_Num_Range_Bins: 173
+    IF1_Num_Range_Bins: 1433
+    SSPA_H_Temperature: 0.000000
+    SSPA_V_Temperature: 0.000000
+    FFT_Point_Selection: -
+    FFT_Windowing_Type: -
+    Shortpulse_StartRange_Selection: 0.500000
+    Shortpulse_StopRange_Selection: 9.000000
+    Midpulse_StartRange_Selection: 9.000000
+    Midpulse_StopRange_Selection: 35.000000
+    Longpulse_StartRange_Selection: 35.000000
+    Longpulse_StopRange_Selection: 250.000000
+    SpeckleFilter_1D: Disable
+    SpeckleFilter_2D: Disable
+    SQIThresholdValue: 0.35
+    RhoThresholdValue: -
+    CCORThresholdValue: -
+    SIGThresholdValue: -
+    LOGThresholdValue: 2.00
+    SNRthresholdValue: -
+    LongPulse_Compression_gain: -20.18
+    MidPulse_Compression_gain: -9.03
+    ShortPulse_Compression_gain: 0.00
+    Horizontal_PowerOffset: 200.55
+    Vertical_PowerOffset: 200.55
+    Horizontal_RF1Radarconstant: -5.50
+    Horizontal_RF2Radarconstant: -12.27
+    Horizontal_RF3Radarconstant: -12.27
+    Vertical_RF1Radarconstant: -5.46
+    Vertical_RF2Radarconstant: -12.37
+    Vertical_RF3Radarconstant: -27.43
+    Horizontal_RF1Noisefloor: -130.00
+    Horizontal_RF2Noisefloor: -125.00
+    Horizontal_RF3Noisefloor: -110.00
+    Vertical_RF1Noisefloor: -130.00
+    Vertical_RF2Noisefloor: -125.00
+    Vertical_RF3Noisefloor: -110.00
+    Horizontal_RF1PowerOffset: -0.01
+    Horizontal_RF2PowerOffset: -0.30
+    Horizontal_RF3PowerOffset: 0.29
+    Vertical_RF1PowerOffset: 0.00
+    Vertical_RF2PowerOffset: 0.00
+    Vertical_RF3PowerOffset: 0.00
+    Horizontal_RF1_VelocityOffset: 0.00
+    Horizontal_RF2_VelocityOffset: 0.00
+    Horizontal_RF3_VelocityOffset: 0.00
+    Vertical_RF1_VelocityOffset: 0.00
+    Vertical_RF2_VelocityOffset: 0.00
+    Vertical_RF3_VelocityOffset: 0.00
+    Horizontal_RF1_SpectralWidthOffset: 0.00
+    Horizontal_RF2_SpectralWidthOffset: 0.00
+    Horizontal_RF3_SpectralWidthOffset: 0.00
+    Vertical_RF1_SpectralWidthOffset: 0.00
+    Vertical_RF2_SpectralWidthOffset: 0.00
+    Vertical_RF3_SpectralWidthOffset: 0.00
+    RF1_PhiDPOffset: 0.00
+    RF2_PhiDPOffset: 16.95
+    RF3_PhiDPOffset: 17.01
+    RF1_ZDROffset: 0.00
+    RF2_ZDROffset: 0.00
+    RF3_ZDROffset: 0.00
+    LDR_Bias: 0.00
+    ZDR_Bias: 0.00
+    Zmin: -20.00
+    Zmax: 60.00
+    Vmin: -60.00
+    Vmax: 60.00
+    Swmin: 0.00
+    Swmax: 10.00
+    Zdrmin: -8.00
+    Zdrmax: 5.00
+    PhiDPmin: -180.00
+    PhiDPmax: 180.00
+    CCmin: 0.00
+    CCmax: 1.00
+    Netcdf_Resolution: 150 m
+    Bit_Selection: Float
+    H-Target1_Bite_OnOff: Off
+    H-Target2_Bite_OnOff: Off
+    V-Target1_Bite_OnOff: Off
+    V-Target2_Bite_OnOff: Off
+    dimensions(sizes): Elevation_Count(1), Azimuth_Count(360), Number_of_Range_Bins(1662), Number_of_Tx_Range_Bins(632), AngleBufferSize(10), Blanking_AngleBufferSize(0), Filter_Coeff_Len(8)
+    variables(dimensions): float32 TxPower_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Tx_Range_Bins), float32 TxPower_Vertical(Elevation_Count, Azimuth_Count, Number_of_Tx_Range_Bins), float32 TxPhase_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Tx_Range_Bins), float32 TxPhase_Vertical(Elevation_Count, Azimuth_Count, Number_of_Tx_Range_Bins), float32 RxPower_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Uncorrected_Reflectivity_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 RxPower_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Uncorrected_Reflectivity_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Velocity_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Velocity_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 ZDR(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 PHIDP(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 RHO(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SW_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SW_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SQI_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SQI_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Unfiltered_RxPower_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 Unfiltered_RxPower_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 CCOR_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 CCOR_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SIG_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SIG_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 LOG_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 LOG_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SNR_Horizontal(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float32 SNR_Vertical(Elevation_Count, Azimuth_Count, Number_of_Range_Bins), float64 Time_Info(Elevation_Count, Azimuth_Count), float32 Elevation_Info(Elevation_Count, Azimuth_Count), float32 Azimuth_Info(Elevation_Count, Azimuth_Count), float32 Distance_Info(Number_of_Range_Bins), int32 NumRadials_Info(Elevation_Count), int32 NumGates_Info(Elevation_Count), float32 ServoAngleBuf(AngleBufferSize), float32 BlankingStartAngle(Blanking_AngleBufferSize), float32 BlankingStopAngle(Blanking_AngleBufferSize), float32 Filter_Co-efficents(Filter_Coeff_Len)
+    groups: 
+
+=== DIMENSIONS ===
+"<class 'netCDF4.Dimension'>": name = 'Elevation_Count', size = 1
+"<class 'netCDF4.Dimension'>": name = 'Azimuth_Count', size = 360
+"<class 'netCDF4.Dimension'>": name = 'Number_of_Range_Bins', size = 1662
+"<class 'netCDF4.Dimension'>": name = 'Number_of_Tx_Range_Bins', size = 632
+"<class 'netCDF4.Dimension'>": name = 'AngleBufferSize', size = 10
+"<class 'netCDF4.Dimension'>" (unlimited): name = 'Blanking_AngleBufferSize', size = 0
+"<class 'netCDF4.Dimension'>": name = 'Filter_Coeff_Len', size = 8
+
+=== VARIABLES ===
+
+Variable: TxPower_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Tx_Range_Bins')
+  Shape: (1, 360, 632)
+  Data type: float32
+  Units: dBm
+
+Variable: TxPower_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Tx_Range_Bins')
+  Shape: (1, 360, 632)
+  Data type: float32
+  Units: dBm
+
+Variable: TxPhase_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Tx_Range_Bins')
+  Shape: (1, 360, 632)
+  Data type: float32
+  Units: dBm
+
+Variable: TxPhase_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Tx_Range_Bins')
+  Shape: (1, 360, 632)
+  Data type: float32
+  Units: dBm
+
+Variable: RxPower_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBm
+
+Variable: Uncorrected_Reflectivity_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBZ
+
+Variable: RxPower_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBm
+
+Variable: Uncorrected_Reflectivity_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBZ
+
+Variable: Velocity_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: m/s
+
+Variable: Velocity_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: m/s
+
+Variable: ZDR
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: PHIDP
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: Degree
+
+Variable: RHO
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: unitless
+
+Variable: SW_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: m/s
+
+Variable: SW_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: m/s
+
+Variable: SQI_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: unitless
+
+Variable: SQI_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: unitless
+
+Variable: Unfiltered_RxPower_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBm
+
+Variable: Unfiltered_RxPower_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dBm
+
+Variable: CCOR_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: CCOR_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: SIG_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: SIG_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: LOG_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: LOG_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: SNR_Horizontal
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: SNR_Vertical
+  Dimensions: ('Elevation_Count', 'Azimuth_Count', 'Number_of_Range_Bins')
+  Shape: (1, 360, 1662)
+  Data type: float32
+  Units: dB
+
+Variable: Time_Info
+  Dimensions: ('Elevation_Count', 'Azimuth_Count')
+  Shape: (1, 360)
+  Data type: float64
+
+Variable: Elevation_Info
+  Dimensions: ('Elevation_Count', 'Azimuth_Count')
+  Shape: (1, 360)
+  Data type: float32
+
+Variable: Azimuth_Info
+  Dimensions: ('Elevation_Count', 'Azimuth_Count')
+  Shape: (1, 360)
+  Data type: float32
+
+Variable: Distance_Info
+  Dimensions: ('Number_of_Range_Bins',)
+  Shape: (1662,)
+  Data type: float32
+
+Variable: NumRadials_Info
+  Dimensions: ('Elevation_Count',)
+  Shape: (1,)
+  Data type: int32
+
+Variable: NumGates_Info
+  Dimensions: ('Elevation_Count',)
+  Shape: (1,)
+  Data type: int32
+
+Variable: ServoAngleBuf
+  Dimensions: ('AngleBufferSize',)
+  Shape: (10,)
+  Data type: float32
+  Units: degree
+
+Variable: BlankingStartAngle
+  Dimensions: ('Blanking_AngleBufferSize',)
+  Shape: (0,)
+  Data type: float32
+  Units: degree
+
+Variable: BlankingStopAngle
+  Dimensions: ('Blanking_AngleBufferSize',)
+  Shape: (0,)
+  Data type: float32
+  Units: degree
+
+Variable: Filter_Co-efficents
+  Dimensions: ('Filter_Coeff_Len',)
+  Shape: (8,)
+  Data type: float32
